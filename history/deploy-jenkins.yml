@@ -1,7 +1,7 @@
 url: https://deploy.absor.top/login?from=%2F
-status: down
-code: 503
-responseTime: 3661
-lastUpdated: 2026-12-29T17:10:25.609Z
+status: up
+code: 200
+responseTime: 1684
+lastUpdated: 2026-12-29T17:19:15.801Z
 startTime: 2022-10-07T10:52:13.000Z
 generator: Upptime <https://github.com/upptime/upptime>
