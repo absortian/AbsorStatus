@@ -181,7 +181,7 @@
     "icon": "https://htmltopdf.absor.top/media/common/logo/logo.png",
     "slug": "api-html-to-pdf",
     "status": "down",
-    "uptime": "44.94%",
+    "uptime": "44.93%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
@@ -192,7 +192,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 433,
+      "2026-12-29": 1031,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -564,23 +564,24 @@
     "url": "https://deploy.absor.top/login?from=%2F",
     "icon": "https://deploy.absor.top/static/3cd36ed7/favicon.ico",
     "slug": "deploy-jenkins",
-    "status": "up",
+    "status": "down",
     "uptime": "99.12%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 632,
-    "timeDay": 577,
-    "timeWeek": 568,
-    "timeMonth": 527,
-    "timeYear": 646,
+    "time": 638,
+    "timeDay": 2119,
+    "timeWeek": 954,
+    "timeMonth": 628,
+    "timeYear": 654,
     "dailyMinutesDown": {
       "2026-03-03": 19,
       "2026-04-21": 27,
       "2026-09-08": 22,
       "2026-10-18": 17,
-      "2026-10-22": 17
+      "2026-10-22": 17,
+      "2026-12-29": 0
     }
   }
 ]
