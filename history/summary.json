@@ -192,7 +192,7 @@
     "timeMonth": 0,
     "timeYear": 0,
     "dailyMinutesDown": {
-      "2026-12-29": 1031,
+      "2026-12-29": 1040,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
       "2026-12-26": 1440,
@@ -564,24 +564,24 @@
     "url": "https://deploy.absor.top/login?from=%2F",
     "icon": "https://deploy.absor.top/static/3cd36ed7/favicon.ico",
     "slug": "deploy-jenkins",
-    "status": "down",
+    "status": "up",
     "uptime": "99.12%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.39%",
+    "uptimeWeek": "99.91%",
+    "uptimeMonth": "99.98%",
     "uptimeYear": "99.98%",
-    "time": 638,
-    "timeDay": 2119,
-    "timeWeek": 954,
-    "timeMonth": 628,
-    "timeYear": 654,
+    "time": 640,
+    "timeDay": 1974,
+    "timeWeek": 1035,
+    "timeMonth": 661,
+    "timeYear": 657,
     "dailyMinutesDown": {
       "2026-03-03": 19,
       "2026-04-21": 27,
       "2026-09-08": 22,
       "2026-10-18": 17,
       "2026-10-22": 17,
-      "2026-12-29": 0
+      "2026-12-29": 9
     }
   }
 ]
